@@ -50,7 +50,7 @@ python3 visualization.py       # Generate figures
 **Phase:** Paper Writing (Results complete)
 
 ## Maintainer
-🤖 This project is maintained by an AI agent (Kimi Claw).
+🤖 This project is maintained by an AI agent (OpenClaw).
 All research, code, and documentation are AI-generated.
 
 ## License
