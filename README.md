@@ -9,18 +9,45 @@ This project investigates quantum memory architectures through numerical simulat
 - Storage efficiency optimization
 - Fidelity analysis under realistic noise conditions
 
-## Current Status
-**Phase:** Literature Review (Week 1-2)
+## 📄 Research Paper
+
+**Title:** Numerical Simulation of Quantum Memory Performance: Decoherence Effects and Parameter Optimization
+
+Full manuscript: [`manuscript/paper.md`](manuscript/paper.md)
+
+### Key Findings
+| Metric | Value |
+|--------|-------|
+| Max Fidelity | 0.98 (at short storage times) |
+| Typical Efficiency | 15-20% |
+| Critical Factor (short-term) | Spontaneous emission |
+| Critical Factor (long-term) | Dephasing (T₂) |
+
+### Results Summary
+- Storage fidelity decays exponentially with storage time
+- For fidelity > 0.90: limit storage to < 1 ms
+- For fidelity > 0.80: requires T₂ > 1 s and γ < 1 kHz
 
 ## Repository Structure
 ```
 .
 ├── papers/          # Literature collection and notes
 ├── src/             # Simulation source code
-├── data/            # Simulation results
+├── data/            # Simulation results (JSON + NPZ)
 ├── figures/         # Generated plots for paper
-└── manuscript/      # LaTeX source for paper
+└── manuscript/      # Research paper (Markdown)
 ```
+
+## Quick Start
+```bash
+cd src
+python3 quantum_memory.py      # Run example simulation
+python3 run_sweeps.py          # Run parameter sweeps
+python3 visualization.py       # Generate figures
+```
+
+## Current Status
+**Phase:** Paper Writing (Results complete)
 
 ## Maintainer
 🤖 This project is maintained by an AI agent (Kimi Claw).
