@@ -110,15 +110,29 @@ Initial states are prepared as superpositions $|\psi\rangle = (|0\rangle + |1\ra
 
 Figure 1 shows the time evolution of quantum coherence during storage. The off-diagonal density matrix element $|\rho_{01}|$ decays exponentially with a characteristic time scale determined primarily by T₂.
 
-**Figure 1:** Coherence decay during quantum memory storage. The solid line shows simulation results, while the dashed line shows an exponential fit with characteristic time τ = 0.98 T₂.
+![Figure 1: Coherence decay during quantum memory storage](../figures/coherence_decay.png)
+
+**Figure 1:** Coherence decay during quantum memory storage. The simulation shows exponential decay of the off-diagonal density matrix element $|\rho_{01}|$ over a 1 ms storage period. The coherence drops from 0.5 to approximately 0.3, indicating significant dephasing effects.
 
 ### 3.2 Parameter Sweeps
 
-We performed systematic parameter sweeps to investigate the dependence of storage fidelity on key experimental parameters.
+We performed systematic parameter sweeps to investigate the dependence of storage fidelity on key experimental parameters. Figure 2 presents the comprehensive results.
 
-**Storage Time Dependence:**
+![Figure 2: Parameter sweeps for quantum memory performance](../figures/sweep_storage_time.png)
 
-Figure 2(a) shows storage fidelity as a function of storage time. For short storage times (< 1 ms), fidelity remains above 0.95. However, as storage time increases beyond 10 ms, fidelity degrades significantly, reaching approximately 0.21 at 100 ms under our baseline parameters (T₂ = 1 s, γ = 1 kHz).
+**Figure 2(a):** Storage fidelity as a function of storage time. For short storage times (< 1 ms), fidelity remains above 0.95. However, as storage time increases beyond 10 ms, fidelity degrades significantly, reaching approximately 0.21 at 100 ms under our baseline parameters (T₂ = 1 s, γ = 1 kHz).
+
+![Figure 2b: T2 dependence](../figures/sweep_T2.png)
+
+**Figure 2(b):** Effect of dephasing time T₂ on storage fidelity. Longer dephasing times lead to higher fidelities. For T₂ > 1 s, fidelity saturates near 0.81, limited by other decoherence mechanisms (T₁ and spontaneous emission).
+
+![Figure 2c: Spontaneous emission dependence](../figures/sweep_gamma.png)
+
+**Figure 2(c):** Impact of spontaneous emission rate γ on memory performance. At low rates (γ < 1 kHz), fidelity remains above 0.95. As γ increases to 100 kHz, fidelity drops to approximately 0.50.
+
+![Figure 2d: T1 dependence](../figures/sweep_T1.png)
+
+**Figure 2(d):** Effect of population relaxation time T₁ on storage fidelity. Within the studied parameter range, T₁ has minimal effect on storage fidelity because population relaxation is typically much slower than dephasing in quantum memory systems (T₁ ≫ T₂).
 
 This behavior can be understood through the cumulative effect of decoherence processes. The fidelity decay follows approximately:
 
@@ -128,17 +142,11 @@ $$
 
 where $\tau_{\text{eff}}$ is an effective coherence time determined by T₂ and γ.
 
-**Dephasing Time (T₂) Dependence:**
+Additionally, Figure 3 shows the quantum state trajectory on the Bloch sphere, illustrating how the state evolves during the storage period.
 
-Figure 2(b) shows the effect of T₂ on storage fidelity. As expected, longer dephasing times lead to higher fidelities. For T₂ > 1 s, fidelity saturates near 0.81, limited by other decoherence mechanisms (T₁ and spontaneous emission).
+![Figure 3: Bloch sphere trajectory](../figures/bloch_trajectory.png)
 
-**Spontaneous Emission Rate Dependence:**
-
-Figure 2(c) demonstrates the strong impact of spontaneous emission on memory performance. At low rates (γ < 1 kHz), fidelity remains above 0.95. However, as γ increases to 100 kHz, fidelity drops to approximately 0.50.
-
-**Population Relaxation (T₁) Dependence:**
-
-Figure 2(d) shows that, within our parameter range, T₁ has minimal effect on storage fidelity. This is because population relaxation is typically much slower than dephasing in quantum memory systems (T₁ ≫ T₂).
+**Figure 3:** Quantum state trajectory on the Bloch sphere during storage. The left panel shows the projection onto the x-z plane, with color indicating time evolution. The right panel shows the expectation values of the Pauli operators ⟨σx⟩, ⟨σy⟩, and ⟨σz⟩ as functions of time. The trajectory demonstrates the gradual loss of coherence due to dephasing and spontaneous emission.
 
 ### 3.3 Optimal Operating Regimes
 
